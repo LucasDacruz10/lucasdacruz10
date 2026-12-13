@@ -3,7 +3,7 @@ Hello everyone, my name is Lucas Dacruz 🇧🇷
 I am a 20-year-old Software Engineering student. I love technology and programming. I am currently developing projects using HTML, CSS, JavaScript, Python and MySQL. I am looking for new experiences, to improve my skills, and to become a great professional in the field.
 
 ## 💼 Profile
-Software Engineering student focused on Full Stack development. Passionate about programming and web development, always seeking to improve my skills and apply my knowledge through practical projects.
+Software Engineering student. always seeking to improve my skills and apply my knowledge through practical projects.
 
 Fast learner with strong problem-solving skills, organization, and commitment. Currently looking for my first opportunity as a **Software Development Intern**.
 
